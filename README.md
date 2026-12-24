@@ -5,13 +5,15 @@
 The negative answer to the infinite log-concavity question of Amdeberhan, Can and Moll (arXiv:1106.4693v1, Problem 3.6, pp. 11–12) at t=2 already follows from Yeats and Uminsky (2007, Theorem 2.1) and from Medina and Straub (2014, Table 1). We extend the three-term calculation to all positive indices. Exactly the rows of N₁ and N₃ are infinitely log-concave. Both are fixed points. In every other row the first four coefficients force the second iterate to be negative at index one.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25586207](https://doi.org/10.5281/zenodo.25586207)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25586206](https://doi.org/10.5281/zenodo.25586206)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [amdeberhan-can-moll-2011-problem-3-6](https://mathesis-omega-research.apps.chrono-ai.fun/papers/amdeberhan-can-moll-2011-problem-3-6?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Which necklace rows of Amdeberhan, Can and Moll are infinitely log-concave? An extension of the Yeats–Uminsky test. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/amdeberhan-can-moll-2011-problem-3-6?version=1
+Haobo Ma, Wenlin Zhang (2026). Which necklace rows of Amdeberhan, Can and Moll are infinitely log-concave? An extension of the Yeats–Uminsky test. Mathesis, version 1. https://doi.org/10.5281/zenodo.25586207
 
 ## Statement progress
 
