@@ -1,0 +1,293 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Which necklace rows of Amdeberhan, Can and Moll are infinitely log-concave? An extension of the Yeats-Uminsky test},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={Necklace binomial coefficients; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Which necklace rows of Amdeberhan, Can and Moll\\ are infinitely log-concave?\\ An extension of the Yeats--Uminsky test}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{20 December 2026}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+The negative answer to the infinite log-concavity question of Amdeberhan,
+Can and Moll (arXiv:1106.4693v1, Problem~3.6, pp.~11--12) at $t=2$
+already follows from Yeats and Uminsky (2007, Theorem~2.1) and from
+Medina and Straub (2014, Table~1).
+We extend the three-term calculation to all positive indices.
+Exactly the rows of $N_1$ and $N_3$ are infinitely log-concave.
+Both are fixed points. In every other row the first four coefficients
+force the second iterate to be negative at index one.
+\end{abstract}
+
+\section{The question and the short rows}
+Amdeberhan, Can and Moll state ordinary log-concavity in
+\cite[Theorem~3.5, p.~11]{acm}. Problem~3.6 concludes,
+\lq\lq The question proposed here is to prove that $N_t(y)$ is infinitely
+logconcave.\rq\rq\ The answer is no even for $t=2$. The same
+entry detects every failure in this family.
+
+For $t\ge1$ let $a^{(t)}$ be the coefficient sequence in
+\cite[eqs.~(3.1)--(3.2), p.~10]{acm},
+\[
+ N_t(y)=\sum_{k=0}^t a^{(t)}_k y^k
+ =\tfrac12\bigl((1+y)^t+(1+y^2)^{\lfloor t/2\rfloor}(1+y)^{t\bmod 2}\bigr).
+\]
+Extend each row by zero to all integer indices. Write
+$(La)_k=a_k^2-a_{k-1}a_{k+1}$.
+A row is infinitely log-concave if $L^j a$ is entrywise nonnegative for
+every integer $j\ge0$, with $L^0 a=a$. Each iterate still vanishes
+outside $[0,t]$, since at an exterior index both the entry and its
+outward neighbor vanish. In particular,
+\[
+  (1,1,1)\ \xrightarrow{L}\ (1,0,1)\ \xrightarrow{L}\ (1,-1,1)
+\]
+gives the first two iterates for $N_2$.
+
+Yeats and Uminsky \cite[Theorems~2.1 and 2.2, p.~2]{yu} give
+the maps $x\mapsto x^2-1$ on $(1,x,1)$ and $x\mapsto x^2-x$ on
+$(1,x,x,1)$. The first yields the calculation above. The second
+fixes the row of $N_3$ at $x=2$. Medina and Straub
+\cite[Example~5.5, Table~1, p.~12]{ms} give $4$ as the least
+positive exponent for which a power of $1+y+y^2$ is
+twice log-concave. Their Example~3.2 (p.~4) lists both fixed rows below.
+
+\begin{theorem}\label{main}
+For each integer $t\ge1$, the zero-extended coefficient row $a^{(t)}$
+of $N_t$ is infinitely log-concave exactly when $t=1$ or $t=3$.
+Otherwise \mbox{$(L^2a^{(t)})_1<0$}.
+\end{theorem}
+
+\newpage
+\section{The first four coefficients}
+\begin{proof}[Proof of Theorem~\ref{main}]
+Since $a_0=1$ for $a=a^{(t)}$, we have $(La)_0=1$. Thus
+\begin{equation}\label{edge}
+ (L^2a)_1=(a_1^2-a_2)^2-(a_2^2-a_1a_3)
+          =a_1(a_1^3-2a_1a_2+a_3).
+\end{equation}
+The cancellation of $a_2^2$ makes the sign test linear in $a_2$.
+
+\smallskip
+\noindent\emph{Even indices.}
+For $t=2m$, $m\ge1$, the second summand in $2N_{2m}$ contributes
+only to the even powers. Hence
+\[
+ a_1=m,\qquad
+ a_2=\tfrac12\left(\binom{2m}{2}+m\right)=m^2,\qquad
+ a_3=\tfrac12\binom{2m}{3}=\frac{m(m-1)(2m-1)}3 .
+\]
+The formula gives $a_3=0$ also for $m=1$. Here $(La)_1=0$, and
+\eqref{edge} gives
+\[
+ (L^2a)_1=m(a_3-m^3)=-\frac{m^2}{3}(m^2+3m-1)<0,
+\]
+since $m^2+3m-1\ge3$.
+
+\noindent\emph{Odd indices.}
+For $t=2m+1$ with $m\ge1$, the factorization
+$N_{2m+1}=(1+y)N_{2m}$ adds consecutive entries of the even row.
+Thus
+\[
+ a_1=m+1,\qquad a_2=m(m+1),\qquad
+ a_3=m^2+\frac{m(m-1)(2m-1)}3=\frac{m(2m^2+1)}3.
+\]
+Substituting in \eqref{edge} gives
+\begin{align*}
+ (L^2a)_1
+ &= (m+1)\bigl((m+1)^2(1-m)+m(2m^2+1)/3\bigr)\\
+ &= -\frac{m+1}{3}\bigl(m(m^2-4)+3(m^2-1)\bigr).
+\end{align*}
+For $m\ge2$ the first term in parentheses is nonnegative and the
+second is positive. Finally $N_1$ and $N_3$ give the rows $(1,1)$
+and $(1,2,2,1)$. Their endpoints remain $1$ and each interior entry
+of the latter remains $2^2-1\cdot2=2$. Both rows therefore remain
+nonnegative under every iterate.
+\end{proof}
+
+For an integer $k\ge0$, a row $a$ is \emph{$k$-log-concave} if
+$L^j a$ is entrywise nonnegative for every integer $0\le j\le k$.
+
+\begin{corollary}
+For integers $t\ge1$ and $k\ge2$, the zero-extended coefficient row
+$a$ of $N_t$ is $k$-log-concave if and only if $La=a$.
+For $t\notin\{1,3\}$ we have $(L^2a)_1=(L^2a)_{t-1}<0$.
+\end{corollary}
+\begin{proof}
+The two fixed rows are nonnegative. Theorem~\ref{main} excludes
+every other row at iterate two.
+Both summands of $2N_t$ have symmetric coefficients, and $L$
+commutes with reversal by its defining formula.
+\end{proof}
+
+\paragraph{Formal statement.}
+In the \href{https://github.com/the-omega-institute/trureturing/blob/806bbaa02ba8a926d25aee810c677646f47e5e3d/D5/S3/Combinatorics/NecklaceRows/AmdeberhanCanMollProblem36.lean}{Lean source}, the private lemmas
+\texttt{second\_iterate\_negative} and \texttt{classification} prove
+the sign and equivalence of Theorem~\ref{main} for zero-extended
+rational rows. The public theorem \texttt{result} refutes the universal
+claim by specializing the classification to $t=2$.
+
+The factorizations of the two values of $(L^2a)_1$ and the
+corollaries are written proofs.
+
+\newpage
+\section{Factors and zeros}
+For $y\ne\pm i$ put
+$R(y)=(1+y)^2/(1+y^2)$. For $m\ge1$ and $r\in\{0,1\}$ we have
+\[
+  2N_{2m+r}(y)=(1+y)^r(1+y^2)^m(1+R(y)^m).
+\]
+The original formula excludes $\pm i$ as roots. Apart from $-1$ at
+odd indices, the zeros therefore satisfy $R(y)^m=-1$.
+
+Following \cite[Theorem~3.7 and Note~3.8, pp.~12--13]{acm}, a
+\emph{necklace point} is a pair $(u,v)=(1/(1+a),b/(1+a))$
+obtained from a zero $y=a+ib$ of some $N_t$, $t\ge1$, with
+$a,b\in\mathbb R$ and $a\ne-1$.
+
+\begin{corollary}[Problem 3.3, p.~11 of \cite{acm}]
+For an integer $t\ge1$, the necklace polynomial $N_t$ is irreducible
+over $\mathbb Q$ exactly when $t$ is a power of two, including $1$.
+\end{corollary}
+\begin{proof}
+If $t=2^j h$ with $h>1$ odd, $N_{2^j}$ divides $N_t$ by
+\cite[Corollary~3.2]{acm}. Indeed for odd $t$ use $1+y$, and for
+even $t$ use $A+B\mid A^h+B^h$ with $A=(1+y)^{2^j}$ and
+$B=(1+y^2)^{2^{j-1}}$.
+The cases $t=1,2$ follow from $1+y$ and $1+y+y^2$.
+
+Let $t=2m$ with $m\ge2$ a power of two. For a root $y$ set
+$\zeta=R(y)$. Then $\zeta^m=-1$ and $X^m+1$ is irreducible by
+Eisenstein at $2$ after shifting $X$ by $1$ (all intermediate
+binomial coefficients are even by reduction modulo $2$).
+Thus $K=\mathbb Q(\zeta)$ has degree $m$. Now
+\[
+ (1-\zeta)y^2+2y+1-\zeta=0,\qquad
+ \Delta=4\zeta(2-\zeta).
+\]
+Taking products over the roots of $X^m+1$ gives
+$\operatorname{N}_{K/\mathbb Q}(\zeta)=1$ and
+$\operatorname{N}_{K/\mathbb Q}(2-\zeta)=2^m+1$.
+The latter lies strictly between $(2^{m/2})^2$ and $(2^{m/2}+1)^2$,
+so it is no rational square. Hence $\Delta$ is no square in $K$.
+Since $\zeta\in\mathbb Q(y)$, the degree of $y$ is $2m$, as required.
+\end{proof}
+
+\begin{corollary}[Note 3.8, p.~13 of \cite{acm}]
+For every integer $t\ge1$, the necklace polynomial $N_t(y)$ in
+$\mathbb C[y]$ is not divisible by
+\[
+ y^8-28y^7+1948y^6-5236y^5+4858y^4-3988y^3+7156y^2-6040y+2245.
+\]
+\end{corollary}
+\begin{proof}
+Division of $2N_t$ by this monic integer polynomial gives an integer
+quotient and remainder. Zero remainder would imply $2245\mid 2N_t(0)=2$.
+\end{proof}
+
+\begin{corollary}[cf. Problem 3.11, p.~14 of \cite{acm}]
+Let $(u,v)$ be an affine algebraic point on the curve
+\[
+ v^2=(u-1)(u^2-u+1).
+\]
+It is a necklace point if and only if $u,v$ are real, $u\ne0$ and
+$y=(1+iv)/u-1$ satisfies $y\ne\pm i$ with
+$(1+y)^2/(1+y^2)$ a root of unity of even order.
+\end{corollary}
+\begin{proof}
+The displayed inverse recovers $y=a+ib$ from $u=1/(1+a)$ and
+$v=b/(1+a)$, excluding $a=-1$. A power of $R(y)$ equals $-1$
+exactly for even order, in which case half the order suffices.
+Thus the inverse gives a zero of some $N_{2m}$, and conversely
+every zero admitting these coordinates passes the test.
+\end{proof}
+This criterion uses coordinates. An intrinsic description in the group
+$A$ of algebraic points would require a further argument.
+
+\newpage
+\section{An identity for the fourth column}
+The reference to A005994 in \cite[p.~9]{acm} concerns the column
+$c_n=[y^4]N_{n+4}(y)$, $n\ge0$, of Losanitsch's triangle A034851.
+Here $[y^4]$ extracts the coefficient of $y^4$.
+Write $b_n$ for the number of nondecreasing lists of $2n$ integers
+from $-3$ to $3$ with sum zero and equally many positive and negative
+terms (A203286) \cite{oeis}. Include the empty list, so $b_0=1$.
+
+\begin{corollary}[Mathar's conjecture in A005994]
+For each integer $n\ge0$, \mbox{$[y^4](N_{n+4}+N_{n+5})$}
+counts nondecreasing lists of $2n+2$ integers from $-3$ to $3$ with
+sum zero and equal numbers of positive and negative entries.
+Equivalently, $c_n+c_{n+1}=b_{n+1}$.
+\end{corollary}
+\begin{proof}
+The coefficient formula gives
+$2c_n=\binom{n+4}4+\binom{\lfloor n/2\rfloor+2}2$, precisely the
+alkane formula for $l(7,n)$ in A005994 \cite{oeis}. Summing gives
+\[
+ C(x)=\sum_{n\ge0}c_nx^n
+ =\frac12\left(\frac1{(1-x)^5}+\frac{1+x}{(1-x^2)^3}\right)
+ =\frac{1+x^2}{(1-x)^3(1-x^2)^2}.
+\]
+In a list counted by $b_n$, record the triples of multiplicities of
+$1,2,3$ on the positive side and of their negatives on the negative
+side. Their difference has both sum and weighted sum zero, hence is
+$(d,-2d,d)$ for a unique integer $d$. Removing their componentwise
+minimum leaves $2|d|$ entries on each side, uniquely determined by
+$d$. Each of the three common multiplicities and the number of
+pairs of zeros is free. Each unit of any of these contributes one to
+$n$. Thus
+\[
+ \sum_{n\ge0}b_n x^n=\frac{1+2\sum_{d\ge1}x^{2d}}{(1-x)^4}
+ = (1+x)C(x).
+\]
+Comparing coefficients proves the identity.
+\end{proof}
+For $n\ge1$, Kamiyama's $T(n,3)$ counts ordered pairs of nondecreasing
+length-$n$ lists in $\{0,1,2,3\}$ with equal sums and equal numbers of
+zeros \cite[Definition~1, pp.~1--2]{k}. Sorting the positive entries
+and the absolute values of the negative entries separately and padding
+both lists with zeros gives a bijection, so $T(n,3)=b_n$.
+Mathar's identity also follows by comparing Kamiyama's formula
+\cite[Theorem~15(iii), p.~11]{k} with the known generating function
+$C(x)$ in A005994 \cite{oeis}, since
+$1+\sum_{n\ge1}T(n,3)x^n=(1+x)C(x)$.
+
+\begin{thebibliography}{9}
+\raggedright
+\bibitem{acm} T. Amdeberhan, M. B. Can and V. H. Moll,
+\emph{Broken bracelets, Molien series, paraffin wax and an elliptic curve
+of conductor 48}, \href{https://arxiv.org/pdf/1106.4693v1}{arXiv:1106.4693v1}
+(2011). Journal version in \emph{SIAM J. Discrete Math.} \textbf{25}
+(2011), \href{https://doi.org/10.1137/110819925}{1843--1859}.
+\bibitem{yu} K. Yeats and D. Uminsky, \emph{Unbounded regions of infinitely
+logconcave sequences}, \href{https://arxiv.org/pdf/math/0703770v1}{arXiv:math/0703770v1} (2007).
+\bibitem{ms} L. A. Medina and A. Straub, \emph{On multiple and infinite log-concavity},
+\href{https://arxiv.org/pdf/1405.1765v1}{arXiv:1405.1765v1} (2014).
+\bibitem{k} Y. Kamiyama, \emph{Proofs of the conjectures about the number
+of pairs of nondecreasing sequences subject to equality-of-zero-multiplicity
+and equality-of-sum constraints},
+\href{https://arxiv.org/pdf/2612.10191v1}{arXiv:2612.10191v1} (2026).
+\bibitem{oeis} OEIS Foundation, \emph{The On-Line Encyclopedia of Integer Sequences},
+\href{https://oeis.org/A034851}{A034851} (rev.~169),
+\href{https://oeis.org/A005994}{A005994} (rev.~93, formula of R.~J. Mathar,
+8 March 2025), \href{https://oeis.org/A203286}{A203286} (rev.~19).
+\end{thebibliography}
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
